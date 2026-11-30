@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "version": "TAKT_M_V5_OFFLINE_SPLIT_EXPORT_1",
+    "source": {
+      "path": "/home/macierz/mukkuyu/AIS-PROJECT/data/raw/ais_merged_passenger.csv",
+      "size_bytes": 7316361868,
+      "mtime_ns": 1790489550320036943,
+      "first_mb_sha256": "73b5cd077617ca9a9482ca72f76e2dc8afcd6d12d47984bc3a4cb73da7ac033c"
+    },
+    "code_sha256": {
+      "TAKT_Manuscript_Pipeline.py": "bb890e17e93abfe552e6197785ab75fc8dfa0ef3e447fc6aa917ac8b268c7cde",
+      "takt_v5_temporal.py": "9ae96aeb1d795788051aa59cfef1f27a690460640a8607fd8cefb4b3c9b027b3",
+      "takt_v5_grid.py": "97f3e411c8bc5a26f40dd97553c6551fc06b4b935d42a39181484e15f00d0a69",
+      "takt_v4_integrated_pilot.py": "e8f3615ca5fc1b41b93fff4805d398a04f56d8091adfa686d367ee7dcd65d540",
+      "takt_step1b_geographic_guard.py": "045b591318f119a2645823917d0a3b82b1097d9032aca85ff919d6d8f2a71c79"
+    },
+    "split_frozen_mmsi": {
+      "train": 94,
+      "val": 23,
+      "test": 25
+    },
+    "config": {
+      "lat_min": 53.5,
+      "lat_max": 58.5,
+      "lon_min": 7.0,
+      "lon_max": 16.5,
+      "sog_max_kn": 60.0,
+      "split_gap_s": 7200,
+      "min_segment_duration_s": 0,
+      "min_segment_points": 1,
+      "sampling_s": 60,
+      "aki_max_missing": 10,
+      "gsvd_base_speed_kn": 40.0,
+      "gsvd_sog_margin_kn": 10.0,
+      "gsvd_local_radius": 7,
+      "gsvd_graph_k": 3,
+      "gsvd_tv_ratio": 2.0,
+      "gsvd_improvement": 0.2,
+      "gsvd_max_repairs": 80,
+      "aki_corrected_dr_blend": 0.35,
+      "aki_velocity_floor_mps": 0.15,
+      "tensor_rank": 5,
+      "tensor_window": 30,
+      "tensor_core_points": 360,
+      "tensor_context_points": 30,
+      "tensor_max_windows": 745,
+      "tensor_iterations": 60,
+      "tensor_outer_iterations": 2,
+      "tensor_sparse_penalty": 2.5,
+      "chunksize": 150000,
+      "buckets": 128,
+      "seed": 42
+    }
+  },
+  "created_utc": "2026-11-15T11:27:38.588269+00:00",
+  "intended_split_percent": "70/15/15",
+  "actual_frozen_vessel_split": {
+    "train": 94,
+    "val": 23,
+    "test": 25
+  },
+  "trajectory_archive_not_training_windows": true,
+  "no_forecasting_leakage_certificate": true,
+  "notes": [
+    "All methods are retrospective; require as-of causal history generation per origin.",
+    "Never use reconstructed targets as independent AIS ground truth.",
+    "No vessel reassigned from existing frozen split.",
+    "Only 142 MMSIs from the frozen window metadata are exported; other raw MMSIs are excluded."
+  ]
+}

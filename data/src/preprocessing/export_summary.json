@@ -1,0 +1,41 @@
+{
+  "completed_vessels": 142,
+  "expected_vessels": 142,
+  "status": "COMPLETE",
+  "split_vessel_counts": {
+    "train": 94,
+    "val": 23,
+    "test": 25
+  },
+  "rows_total_by_split": {
+    "train": {
+      "grid_rows": 1252861,
+      "rows_EXACT_GRID_SOURCE": 123656,
+      "rows_TIME_AWARE_ENU": 878537,
+      "rows_EXTENDED_AKI": 65547,
+      "rows_CTMTR": 2463,
+      "rows_HYBRID_LINEAR": 30480,
+      "rows_UNRESOLVED": 152178
+    },
+    "val": {
+      "grid_rows": 258767,
+      "rows_EXACT_GRID_SOURCE": 20725,
+      "rows_TIME_AWARE_ENU": 164487,
+      "rows_EXTENDED_AKI": 7010,
+      "rows_CTMTR": 1837,
+      "rows_HYBRID_LINEAR": 3978,
+      "rows_UNRESOLVED": 60730
+    },
+    "test": {
+      "grid_rows": 201743,
+      "rows_EXACT_GRID_SOURCE": 16282,
+      "rows_TIME_AWARE_ENU": 126013,
+      "rows_EXTENDED_AKI": 12110,
+      "rows_CTMTR": 1068,
+      "rows_HYBRID_LINEAR": 5166,
+      "rows_UNRESOLVED": 41104
+    }
+  },
+  "report_time_utc": "2026-11-15T16:50:46.724407+00:00",
+  "DO_NOT_USE_FOR_FORECASTING_UNTIL_CAUSAL_WINDOWS_REBUILT": true
+}
