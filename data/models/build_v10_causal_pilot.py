@@ -1,24 +1,4 @@
-#!/usr/bin/env python3
-"""ST-Bi-Attention V10: CAUSAL, measured-target AIS window PILOT builder.
 
-Reads original per-vessel raw AIS staged by TAKT-M v5. DOES NOT use the
-retrospective TAKT-M v5 grid, its future-informed segments or anchor choices.
-Input grid at each minute uses only earlier/equal time AIS and short kinematic
-extrapolation. Targets are genuine AIS reports nearest each future grid time.
-
-Creates only a PILOT dataset. It has no certified training manifest; the V10
-training script is intentionally unable to train on it. Inspect pilot results
-and the geographic/trajectory-quality rules before a full split export.
-
-Supported raw timestamp formats:
-  passenger: YYYY-MM-DD HH:MM:SS
-  tanker:    DD/MM/YYYY HH:MM:SS
-
-Example:
- python build_v10_causal_pilot.py --type passenger --mmsi 210399000
- python build_v10_causal_pilot.py --type tanker --mmsi 265724260
- python build_v10_causal_pilot.py --self-test
-"""
 from __future__ import annotations
 
 import argparse
