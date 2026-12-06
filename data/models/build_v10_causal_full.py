@@ -1,19 +1,4 @@
-#!/usr/bin/env python3
-"""Resume-safe, per-MMSI full-scale causal AIS 120/20 SHARD EXPORT.
 
-First run small sample: --type passenger --max-vessels 2
-Then all: --type passenger --max-vessels 0
-Repeat for tanker. One script per frozen type; process ALL three splits.
-
-Uses the verified build_v10_causal_pilot.py *logic*; never imports its CLI.
-Writes new per-vessel shards with atomic completion records. An absent
-training manifest is intentional: full-scale geographic audits, raw label
-quality and leak tests must be completed independently before concatenating
-shards or training any forecasting model.
-
-Requires: build_v10_causal_pilot.py adjacent to this file; existing TAKT-M v5
-raw staging, frozen split metadata, numpy, pandas.
-"""
 from __future__ import annotations
 
 import argparse
